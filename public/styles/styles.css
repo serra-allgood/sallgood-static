@@ -1,0 +1,111 @@
+@font-face {
+  font-family: "Recursive";
+  src: url("/public/fonts/Recursive_VF.woff2") format("woff2");
+  font-weight: 300 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --background: #B196FF;
+  --muted: #DC9CFF;
+  --secondary: #F78DFF;
+  --tertiary: #FF72DD;
+  --primary: #FFE494;
+  --highlight: #AFFF94;
+}
+
+body {
+    font-family: "Recursive", system-ui, Arial, sans-serif;
+    background-color: var(--background);
+    font-size: 1.5rem;
+}
+
+.layout {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 8rem 1fr;
+    min-height: 100vh;
+    margin-left: 16rem;
+    margin-right: 16rem;
+}
+
+.sidebar {
+    display: flex;
+    grid-row: span 3;
+    align-items: center;
+    justify-content: end;
+    font-size: 2rem;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.navbar {
+    margin-right: 1rem;
+}
+
+.navlink {
+    list-style: none;
+    padding-top: 1rem;
+}
+
+.navlink .link {
+    text-decoration: none;
+    color: #000000;
+}
+
+.navlink .link:hover {
+    text-decoration: underline;
+}
+
+.navlink.active {
+    list-style: square;
+    color: var(--highlight);
+}
+
+.link {
+    color: var(--highlight);
+}
+
+main {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    padding-left: 1rem;
+    border-left: 2px solid black;
+    min-height: 100vh;;
+}
+
+#content {
+    margin-right: 24rem;
+}
+
+.page-header {
+    font-style: oblique;
+    font-size: 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 12rem;
+}
+
+hgroup > * {
+    margin: 0.5rem 0;
+}
+
+.subheader {
+    font-size: 1.75rem;
+}
+
+.tagline {
+    color: var(--primary);
+}
+
+.avatar {
+    border-radius: 50%;
+}
+
+.page-titles {
+    display: inline-block;
+}
